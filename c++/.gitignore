@@ -1,0 +1,22 @@
+# 编译产物
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.dSYM/
+
+# 顶层无后缀可执行文件：只保留源码、文档和本文件
+/*
+!*.cpp
+!*.cc
+!*.cxx
+!*.h
+!*.hpp
+!*.hxx
+!*.md
+!.gitignore

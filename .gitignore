@@ -1,10 +1,22 @@
+# 本地文件
 talk.txt
 
-# c++ 编译产物（仅保留源码与文档）
-c++/*
-!c++/*.cpp
-!c++/*.cc
-!c++/*.cxx
-!c++/*.h
-!c++/*.hpp
-!c++/*.md
+# 虚拟环境
+.venv/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志与临时文件
+*.log
+*.tmp
+.tmp/

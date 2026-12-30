@@ -1,0 +1,13 @@
+# 编译产物
+*.class
+*.jar
+*.war
+*.ear
+
+# 构建目录
+target/
+build/
+.gradle/
+
+# IDE
+*.iml
