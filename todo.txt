@@ -1,0 +1,5 @@
+1. pyhton 基础语法
+2. AI 八股
+3. pyhton 实践项目
+4. lanchain、langgraph
+
